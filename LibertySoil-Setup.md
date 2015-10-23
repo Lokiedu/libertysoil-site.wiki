@@ -95,6 +95,8 @@ We have included a Vagrant container based off of [VagrantEasy](https://github.c
 
 It runs Ubuntu 14.04 and installs everything necessary for the application to be run from within the container, but with access to the repository files from a shared folder on your host machine.
 
+[https://github.com/Lokiedu/libertysoil-vagrant](https://github.com/Lokiedu/libertysoil-vagrant)
+
 ### Requirements
 
 In order to use the VagrantEasy container you must have installed:

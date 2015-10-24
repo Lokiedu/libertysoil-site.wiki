@@ -196,7 +196,7 @@ $ vagrant suspend
 ### Requirements
 
 * Redis 3.0
-* Postgres 4.9
+* Postgres 9.4
 * NodeJS (4.2.1 is actively used by developers now)
 
 ### Running

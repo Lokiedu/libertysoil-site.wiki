@@ -1,5 +1,20 @@
 This page contains API methods grouped by its _target object_ and named by _actions_ which they represent.
 
+## Table of contents
+
+1. [Account]()
+2. [Users]()
+3. [Posts]()
+4. [Files]()
+5. [Location]()
+6. [Search]()
+7. [Tags]()
+  1. [Hashtags]()
+  2. [Geotags]()
+  3. [Schools]()
+8. [Test]()
+9. [Quotes]()
+
 ### Account
 
 1. [Sign up]()

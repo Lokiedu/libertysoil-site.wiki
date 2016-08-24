@@ -2,18 +2,18 @@ This page contains API methods grouped by its _target object_ and named by _acti
 
 ## Table of contents
 
-1. [Account]()
-2. [Users]()
-3. [Posts]()
-4. [Files]()
-5. [Location]()
-6. [Search]()
-7. [Tags]()
-  1. [Hashtags]()
-  2. [Geotags]()
-  3. [Schools]()
-8. [Test]()
-9. [Quotes]()
+1. [Account](#account)
+2. [Users](#users)
+3. [Posts](#posts)
+4. [Files](#files)
+5. [Location](#location)
+6. [Search](#search)
+7. [Tags](#tags)
+  1. [Hashtags](#hashtags)
+  2. [Geotags](#geotags)
+  3. [Schools](#schools)
+8. [Test](#test)
+9. [Quotes](#quotes)
 
 ### Account
 

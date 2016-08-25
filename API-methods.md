@@ -17,7 +17,7 @@ This page contains API methods grouped by its _target object_ and named by _acti
 
 ### Account
 
-1. [Sign up]()
+1. [Sign up](https://github.com/Lokiedu/libertysoil-site/wiki/API-Sign-up)
 2. [Verify email]()
 3. [Log in]()
 4. [Log out]()

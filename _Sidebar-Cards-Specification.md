@@ -1,0 +1,1 @@
+[Cards Specification](https://github.com/Lokiedu/libertysoil-site/wiki/Cards-specification)

@@ -1,0 +1,1 @@
+This section is dedicated to semi-ready tasks and is aiming to reduce noise on Trello boards.

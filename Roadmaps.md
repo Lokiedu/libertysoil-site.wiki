@@ -1,0 +1,1 @@
+Read / unread indication storage / architecture for every post / user.

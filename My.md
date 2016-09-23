@@ -1,4 +1,1 @@
-My Content
-
-v.1 - https://trello.com/c/D5P2ixNV/817-tools-my-v-1
-
+[Project](https://github.com/Lokiedu/libertysoil-site/projects/7) - [Burndown](https://github.com/Lokiedu/libertysoil-site/milestones/8/edit#burndown?milestoneId=8) - [Epic](https://github.com/Lokiedu/libertysoil-site/issues/649) - [Milestone](https://github.com/Lokiedu/libertysoil-site/milestone/8) - [Wiki](https://github.com/Lokiedu/libertysoil-site/wiki/My/) 

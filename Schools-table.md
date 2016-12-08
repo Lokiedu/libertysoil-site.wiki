@@ -21,7 +21,7 @@
 | `required_languages` | `jsonb` | An array or a single string. |
 | `country_id` | `uuid` | The foreign key of an associated country geotag (references the `geotags` table). |
 | `post_count` | `integer` | Cached amount of posts which contain the school as a tag. |
-| **Address is stored in separate text fields:** | | |
+| | | |
 | `postal_code` | `text` | |
 | `city` | `text` | |
 | `address1` | `text` | |

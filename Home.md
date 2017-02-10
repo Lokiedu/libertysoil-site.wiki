@@ -1,9 +1,5 @@
 ## Contents
 
-### [Getting Started](https://github.com/Lokiedu/libertysoil-site/wiki/Getting-Started)
-
-### [Data types](https://github.com/Lokiedu/libertysoil-site/wiki/Data-types)
-
 ### [API methods](https://github.com/Lokiedu/libertysoil-site/wiki/API-methods)
 
 ## 6th December 2016 - v.2 prototypes for all pages

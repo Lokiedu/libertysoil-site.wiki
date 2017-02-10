@@ -1,1 +1,0 @@
-[Project](https://github.com/Lokiedu/libertysoil-site/projects/8) - [Burndown](https://github.com/Lokiedu/libertysoil-site/projects/8#burndown?milestoneId=9) - [Epic](https://github.com/Lokiedu/libertysoil-site/issues/653) - [Milestone](https://github.com/Lokiedu/libertysoil-site/milestone/9) - [Wiki](https://github.com/Lokiedu/libertysoil-site/wiki/Functional%20bugs) 

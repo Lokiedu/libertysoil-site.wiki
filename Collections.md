@@ -1,1 +1,0 @@
-Collections: visual, pinterest/pocket-like groups of LibertySoil.org posts. 

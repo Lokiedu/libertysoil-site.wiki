@@ -2,7 +2,15 @@
 
 ### [API methods](https://github.com/Lokiedu/libertysoil-site/wiki/API-methods)
 
-## 6th December 2016 - v.2 prototypes for all pages
+### [API Sign up](https://github.com/Lokiedu/libertysoil-site/wiki/API-Sign-up)
+
+###[Local Setup](https://github.com/Lokiedu/libertysoil-site/wiki/Setup)
+
+###[Schools](https://github.com/Lokiedu/libertysoil-site/wiki/Schools-table)
+
+## 10th Feb 2017 - v.1.9 in the works, major cleanup.
+
+## What is LibertySoil?
 
 LibertySoil is a purpose-built crowdsourcing engine. Like Turing's machine was made to crack Enigma - we are building a software systems and tools to advance change in world's education systems. 
 

@@ -10,6 +10,8 @@
 
 ## What is LibertySoil?
 
+<table><tr><td>x</td></tr><table>
+
 LibertySoil is a purpose-built crowdsourcing engine. Like Turing's machine was made to crack Enigma - we are building a software systems and tools to advance change in world's education systems. 
 
 We aim to supply processes such as social innovation and social activism, development and implementation of human rights and liberties, scientific discovery. 

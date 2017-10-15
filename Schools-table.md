@@ -20,14 +20,13 @@
 | `country_id` | `uuid` | | The foreign key of an associated country geotag (references the `geotags` table). |
 | `post_count` | `integer` | | Cached amount of posts which contain the school as a tag. |
 | | | |
-| `postal_code` | `text` | | |
-| `city` | `text` | | |
-| `address1` | `text` | | |
-| `address2` | `text` | | |
+| `postal_code` | `text` | `address.postalCode` | |
+| `city` | `text` | `address.addressCity` | |
+| `address` | `text` | `address` | |
 | `house` | `text` | | |
-| `phone` | `text` | | |
+| `phone` | `text` | `telephone` | |
 | **URLs:** | | | |
-| `website` | `text` | | |
+| `website` | `text` | `url` | |
 | `facebook` | `text` | | |
 | `twitter` | `text` | | |
 | `wikipedia` | `text` | | |

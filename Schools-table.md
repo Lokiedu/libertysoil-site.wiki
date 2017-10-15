@@ -1,3 +1,7 @@
+### To-do:
+- [ ] Combine `principal_name` and `principal_surname` into `principal`.
+
+
 | Name          | Type      | schema.org   | Description |
 | ------------- | --------- | ------------ | ----------- |
 | `id` | `uuid` | | |

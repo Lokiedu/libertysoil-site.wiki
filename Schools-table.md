@@ -24,7 +24,7 @@
 | `city` | `text` | `address.addressCity` | |
 | `address` | `text` | `address` | |
 | `house` | `text` | | |
-| `phone` | `text` | `telephone` | |
+| `phone` | `text` | `telephone`, `address.telephone` | |
 | **URLs:** | | | |
 | `website` | `text` | `url` | |
 | `facebook` | `text` | | |

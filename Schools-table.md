@@ -1,7 +1,10 @@
-### To-do:
+## To-do:
 - [ ] Combine `principal_name` and `principal_surname` into `principal`.
 
 
+
+
+## Table
 | Name          | Type      | schema.org   | Description |
 | ------------- | --------- | ------------ | ----------- |
 | `id` | `uuid` | | |
